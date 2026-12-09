@@ -14,4 +14,5 @@ Then open `http://localhost:8080` in your browser.
 
 ##Live website app
 
-https://nathan00yiu.github.io/ledgerflow/
+https://nathan00yiu.github.io/ledgerflow/ (not available now)
+can use my ledgerflowv2 at https://github.com/Nathan00yiu/ledgerflowv2
